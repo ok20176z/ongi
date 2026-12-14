@@ -1,5 +1,5 @@
 // Ongi service worker: app shell offline + runtime cache for map tiles and fonts.
-const VERSION = 'ongi-v37'
+const VERSION = 'ongi-v38'
 const SHELL = `${VERSION}-shell`
 const RUNTIME = `${VERSION}-runtime`
 const TILES = `${VERSION}-tiles`
